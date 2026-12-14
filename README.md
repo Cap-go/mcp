@@ -207,6 +207,7 @@ This repository holds the [MCP Registry](https://registry.modelcontextprotocol.i
 
 - [`server.json`](server.json): `app.capgo/capgo`, the hosted server.
 - [`cli/server.json`](cli/server.json): `app.capgo/cli`, the local server in the `@capgo/cli` npm package.
+- [`.mcp.json`](.mcp.json): the hosted server in the standard `mcpServers` format, for plugin directories and tools that read a repo root config.
 
 To publish manually, install [`mcp-publisher`](https://github.com/modelcontextprotocol/registry), log in with `mcp-publisher login http --domain capgo.app` and the registry key, then run `mcp-publisher publish` (or `mcp-publisher publish cli/server.json`).
 
