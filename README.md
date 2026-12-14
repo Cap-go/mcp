@@ -194,6 +194,13 @@ Both servers also publish the [Capgo skills](https://github.com/Cap-go/capgo-ski
 
 See the [Capgo MCP documentation](https://capgo.app/docs/ai/mcp/) and the [CLI MCP reference](https://capgo.app/docs/cli/reference/mcp/) for the full reference.
 
+## Source
+
+The server code lives in [Cap-go/capgo.app](https://github.com/Cap-go/capgo.app). This repository holds the install docs and listing metadata.
+
+- Hosted server: [`supabase/functions/_backend/mcp`](https://github.com/Cap-go/capgo.app/tree/main/supabase/functions/_backend/mcp)
+- Local server in `@capgo/cli`: [`cli`](https://github.com/Cap-go/capgo.app/tree/main/cli)
+
 ## Related
 
 - [Capgo docs](https://capgo.app/docs/)
