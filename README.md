@@ -1,5 +1,7 @@
 # Capgo MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-cap-go-mcp-e5474af7/badge.svg)](https://www.tensorblock.co/mcp/servers/github-cap-go-mcp-e5474af7)
+
 Capgo: push fixes to your Capacitor users in minutes, build signed iOS and Android apps without a Mac, and roll back in one click.
 
 This is the official MCP server for [Capgo](https://capgo.app). It lets AI assistants work with your Capgo account: list apps and bundles, move a channel to a new bundle, pause a rollout, check update health, request native builds and read their logs, all from a chat.
